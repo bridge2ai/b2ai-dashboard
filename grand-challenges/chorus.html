@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>CHoRUS – Bridge2AI Impact</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-e5c57049de06ea1e6811843433896cbf.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script src="../site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<script src="../site_libs/plotly-binding-4.12.0/plotly.js"></script>
+<script src="../site_libs/typedarray-0.1/typedarray.min.js"></script>
+<script src="../site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<link href="../site_libs/crosstalk-1.2.2/css/crosstalk.min.css" rel="stylesheet">
+<script src="../site_libs/crosstalk-1.2.2/js/crosstalk.min.js"></script>
+<link href="../site_libs/plotly-htmlwidgets-css-2.25.2/plotly-htmlwidgets.css" rel="stylesheet">
+<script src="../site_libs/plotly-main-2.25.2/plotly-latest.min.js"></script>
+<link href="../site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+<link href="../site_libs/datatables-css-0.0.0/datatables-crosstalk.css" rel="stylesheet">
+<script src="../site_libs/datatables-binding-0.34.0/datatables.js"></script>
+<link href="../site_libs/dt-core-1.13.6/css/jquery.dataTables.min.css" rel="stylesheet">
+<link href="../site_libs/dt-core-1.13.6/css/jquery.dataTables.extra.css" rel="stylesheet">
+<script src="../site_libs/dt-core-1.13.6/js/jquery.dataTables.min.js"></script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Bridge2AI Impact</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Overview</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-grand-challenges" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Grand Challenges</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-grand-challenges">    
+        <li>
+    <a class="dropdown-item" href="../grand-challenges/voice.html">
+ <span class="dropdown-text">Voice</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../grand-challenges/ai-readi.html">
+ <span class="dropdown-text">AI-READI</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../grand-challenges/chorus.html">
+ <span class="dropdown-text">CHoRUS</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../grand-challenges/cm4ai.html">
+ <span class="dropdown-text">CM4AI</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../measures/adoption.html"> 
+<span class="menu-text">Adoption</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../measures/dissemination.html"> 
+<span class="menu-text">Dissemination</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../measures/network.html"> 
+<span class="menu-text">Network</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#data-access" id="toc-data-access" class="nav-link active" data-scroll-target="#data-access">Data access</a></li>
+  <li><a href="#publications-and-citations" id="toc-publications-and-citations" class="nav-link" data-scroll-target="#publications-and-citations">Publications and citations</a></li>
+  <li><a href="#code-repositories" id="toc-code-repositories" class="nav-link" data-scroll-target="#code-repositories">Code repositories</a></li>
+  <li><a href="#members" id="toc-members" class="nav-link" data-scroll-target="#members">Members</a></li>
+  <li><a href="#team-science-surveys" id="toc-team-science-surveys" class="nav-link" data-scroll-target="#team-science-surveys">Team science surveys</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">CHoRUS</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- Shared body of the four Grand Challenge pages. Each page sets `g` before including this file. -->
+<div class="gc-rule" style="background: #009E73;">
+
+</div>
+<p><span class="lede">AI/ML for Clinical Care Grand Challenge. Data resources: <a href="https://b2ai.standards.synapse.org/Explore/Organization/OrganizationDetailsPage?id=B2AI_ORG:115">Standards Explorer</a> (datasets, data manifest, relevant standards and datasheet) · <a href="https://bridge2ai.github.io/data-sheets-schema/html_output/concatenated/curated/CHORUS_human_readable.html">D4D datasheet</a></span></p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="impact-tiles">
+<div class="impact-tile">
+<div class="impact-tile-value">95</div>
+<div class="impact-tile-label">Funded papers</div>
+<div class="impact-tile-note">published works, November 6, 2026</div>
+</div>
+<div class="impact-tile">
+<div class="impact-tile-value">1,858</div>
+<div class="impact-tile-label">Citations</div>
+<div class="impact-tile-note">November 6, 2026</div>
+</div>
+<div class="impact-tile">
+<div class="impact-tile-value">1.75</div>
+<div class="impact-tile-label">Median Relative Citation Ratio</div>
+<div class="impact-tile-note">14 papers old enough to score</div>
+</div>
+<div class="impact-tile">
+<div class="impact-tile-value">96</div>
+<div class="impact-tile-label">Members</div>
+<div class="impact-tile-note">everyone ever onboarded</div>
+</div>
+<div class="impact-tile">
+<div class="impact-tile-value">27</div>
+<div class="impact-tile-label">Public code repositories</div>
+<div class="impact-tile-note">32 contributors</div>
+</div>
+</div>
+</div>
+</div>
+<section id="data-access" class="level2">
+<h2 class="anchored" data-anchor-id="data-access">Data access</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div class="impact-pending">CHoRUS data are analyzed inside a controlled cloud environment and cannot be downloaded, so there is no public download counter.</div>
+</div>
+</div>
+<p class="impact-source">
+Counters read from each hosting service on December 7, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once.
+</p>
+</section>
+<section id="publications-and-citations" class="level2">
+<h2 class="anchored" data-anchor-id="publications-and-citations">Publications and citations</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div id="htmlwidget-cfd3f7dd9ff31f77ac5b" style="width:100%;height:270px;" class="plotly html-widget"></div>
+<script type="application/json" data-for="htmlwidget-cfd3f7dd9ff31f77ac5b">{"x":{"visdat":{"13abf35c58aa4":["function () ","plotlyVisDat"]},"cur_data":"13abf35c58aa4","attrs":{"13abf35c58aa4":{"x":{},"y":{},"marker":{"color":"#009E73"},"hovertemplate":"%{x}<br>%{y} papers<extra><\/extra>","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"height":280,"margin":{"b":10,"l":10,"t":40,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"","gridcolor":"#EEEEEE","zeroline":false,"dtick":1},"yaxis":{"domain":[0,1],"automargin":true,"title":"Papers","gridcolor":"#EEEEEE","zeroline":false},"font":{"family":"Source Sans 3, Source Sans Pro, Helvetica, Arial, sans-serif","size":13},"legend":{"orientation":"h","x":0,"xanchor":"left","y":1.02,"yanchor":"bottom","traceorder":"normal"},"showlegend":false,"bargap":0.25,"hoverlabel":{"bgcolor":"white"},"hovermode":"closest"},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displaylogo":false,"modeBarButtonsToRemove":["lasso2d","select2d"]},"data":[{"x":[2022,2023,2024,2025,2026],"y":[2,11,38,24,11],"marker":{"color":"#009E73","line":{"color":"rgba(31,119,180,1)"}},"hovertemplate":["%{x}<br>%{y} papers<extra><\/extra>","%{x}<br>%{y} papers<extra><\/extra>","%{x}<br>%{y} papers<extra><\/extra>","%{x}<br>%{y} papers<extra><\/extra>","%{x}<br>%{y} papers<extra><\/extra>"],"type":"bar","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<p class="impact-source">
+Papers by publication year, from the July 22, 2026 bridge2aikg snapshot (86 papers). The paper and citation counts above are from the newer Citation Report.
+</p>
+<p><strong>Recent publications</strong></p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-fabd853aacd75ea1588a" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-fabd853aacd75ea1588a">{"x":{"filter":"none","vertical":false,"data":[["Nov 18, 2026","Nov 11, 2026","Nov 7, 2026","Nov 1, 2026","Nov 1, 2026","Nov 1, 2026","Nov 1, 2026","Nov 1, 2026","Nov 1, 2026","Nov 1, 2026","Oct 19, 2026","Oct 15, 2026","Oct 9, 2026"],["<a href=\"https://doi.org/10.1016/j.jacadv.2026.103488\" target=\"_blank\">Multiview Integration for Robust Echocardiographic Embeddings: Accessible AI for Clinical Practice<\/a>","<a href=\"https://doi.org/10.1097/ccm.0000000000007419\" target=\"_blank\">Evaluation of Sequential Organ Failure Assessment-2 Performance Across Demographic Subgroups: An External Validation Using MIMIC-IV<\/a>","<a href=\"https://doi.org/10.7759/cureus.119265\" target=\"_blank\">The Healer’s Blind Spot: Hubris in the Age of Artificial Intelligence<\/a>","<a href=\"https://doi.org/10.1016/j.lana.2026.101702\" target=\"_blank\">Political economy and epistemic injustice in health AI in the Americas<\/a>","<a href=\"https://doi.org/10.1016/j.lana.2026.101699\" target=\"_blank\">Governance, liability, and community oversight for health AI in the Americas<\/a>","<a href=\"https://doi.org/10.1016/j.lana.2026.101700\" target=\"_blank\">Bilateral knowledge flow in clinical AI across the Americas<\/a>","<a href=\"https://doi.org/10.1016/j.lana.2026.101703\" target=\"_blank\">Preserving clinical competence alongside AI in resource-constrained settings of the Americas<\/a>","<a href=\"https://doi.org/10.1016/j.lana.2026.101701\" target=\"_blank\">Setting-specific validation and lifecycle oversight for clinical AI in the Americas<\/a>","<a href=\"https://doi.org/10.1016/j.thorsurg.2026.09.010\" target=\"_blank\">Reframing Artificial Intelligence Adoption in Lung Cancer Care<\/a>","<a href=\"https://doi.org/10.1016/j.patter.2026.101714\" target=\"_blank\">The Common Fund Data Ecosystem<\/a>","<a href=\"https://doi.org/10.1038/s44387-026-00171-6\" target=\"_blank\">The crystal ball problem: why prediction models are not guaranteed to improve health outcomes<\/a>","<a href=\"https://doi.org/10.1093/cid/ciag549\" target=\"_blank\">Progressing From Association to Causation: Examining Prior Antibiotic Exposure and Antimicrobial Resistance Across Three US Health Systems Using Causal Machine Learning<\/a>","<a href=\"https://doi.org/10.1038/s41591-026-04691-1\" target=\"_blank\">AI-assisted scoping review of code sharing in clinical prediction model research<\/a>"],["JACC Advances","Critical Care Medicine","Cureus","The Lancet Regional Health - Americas","The Lancet Regional Health - Americas","The Lancet Regional Health - Americas","The Lancet Regional Health - Americas","The Lancet Regional Health - Americas","Thoracic surgery clinics/Thorac. surg. clin.","Patterns","npj Artificial Intelligence","Clinical Infectious Diseases","Nature Medicine"]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Published<\/th>\n      <th>Title<\/th>\n      <th>Venue<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"scrollX":true,"order":[],"autoWidth":true,"columnDefs":[{"width":"420px","targets":1},{"name":"Published","targets":0},{"name":"Title","targets":1},{"name":"Venue","targets":2}],"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<p class="impact-source">
+Journal and conference papers published from October 1, 2026 whose OpenAlex funding record names a Bridge2AI award, pulled from OpenAlex on December 7, 2026. Funding records are sometimes added weeks after publication, so recent months can fill in later.
+</p>
+<p>Papers NIH RePORTER links to this project’s award, with field-normalized citation impact from NIH iCite (Relative Citation Ratio: 1.0 is the field average).</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-6c81f91f5e5f2812127b" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-6c81f91f5e5f2812127b">{"x":{"filter":"none","vertical":false,"data":[["<a href=\"https://pubmed.ncbi.nlm.nih.gov/38664108\" target=\"_blank\">The effect of using a large language model to respond to patient messages.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38236824\" target=\"_blank\">Peer review of GPT-4 technical report and systems card.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/39313595\" target=\"_blank\">A toolbox for surfacing health equity harms and biases in large language models.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/37580570\" target=\"_blank\">Digital health and acute kidney injury: consensus report of the 27th Acute Disease Quality Initiative workgroup.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/37607072\" target=\"_blank\">Practice Standards for the Use of Multimodality Neuromonitoring: A Delphi Consensus Process.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38552451\" target=\"_blank\">Minimizing bias when using artificial intelligence in critical care medicine.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/36434848\" target=\"_blank\">Continuous ECG monitoring should be the heart of bedside AI-based predictive analytics monitoring for early detection of clinical deterioration.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38642921\" target=\"_blank\">Building a house without foundations? A 24-country qualitative interview study on artificial intelligence in intensive care medicine.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/36440460\" target=\"_blank\">Multi-dimensional patient acuity estimation with longitudinal EHR tokenization and flexible transformer networks.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/37415510\" target=\"_blank\">Practice-Pattern Variation in Sedation of Neurotrauma Patients in the Intensive Care Unit: An International Survey.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/37974186\" target=\"_blank\">ClotCatcher: a novel natural language model to accurately adjudicate venous thromboembolism from radiology reports.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38585187\" target=\"_blank\">Dynamic Delirium Prediction in the Intensive Care Unit using Machine Learning on Electronic Health Records.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/37883866\" target=\"_blank\">Forecasting algorithms in the ICU.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/37971334\" target=\"_blank\">POSTCARDS from a SIESTA: Crossing the Translational and Generalizability Gap for Predictive Models of Acute Respiratory Distress Syndrome-Related Mortality.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38879585\" target=\"_blank\">A multimodal framework for extraction and fusion of satellite images and public health data.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/39484409\" target=\"_blank\">AI-readiness for Biomedical Data: Bridge2AI Recommendations.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38839426\" target=\"_blank\">Artificial intelligence in healthcare: Opportunities come with landmines.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38343827\" target=\"_blank\">BRSET: A Brazilian Multilabel Ophthalmological Dataset of Retina Fundus Photos.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38965365\" target=\"_blank\">Competing interests: digital health and indigenous data sovereignty.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/40313683\" target=\"_blank\">Cross-Care: Assessing the Healthcare Implications of Pre-training Data on Language Model Bias.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38746100\" target=\"_blank\">DF-DM: A foundational process model for multimodal data fusion in the artificial intelligence era.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38598464\" target=\"_blank\">Deep learning to predict rapid progression of Alzheimer's disease from pooled clinical trials: A retrospective study.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/39016273\" target=\"_blank\">Deriving Automated Device Metadata From Intracranial Pressure Waveforms: A Transforming Research and Clinical Knowledge in Traumatic Brain Injury ICU Physiology Cohort Analysis.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/39643820\" target=\"_blank\">Detecting and Mitigating the Clever Hans Effect in Medical Imaging: A Scoping Review.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38562711\" target=\"_blank\">Does diversity beget diversity? A scientometric analysis of over 150,000 studies and 49,000 authors published in high-impact medical journals between 2007 and 2022.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38471396\" target=\"_blank\">Drop the shortcuts: image augmentation improves fairness and decreases AI detection of race and other demographics from medical images.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/39126370\" target=\"_blank\">Efficiency and safety of high-dose undiluted intravenous push levetiracetam loading doses compared to intravenous infusion in seizing patients: A retrospective cohort study.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/39504136\" target=\"_blank\">Electronic Health Record Data Quality and Performance Assessments: Scoping Review.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38713889\" target=\"_blank\">Navigating the Complexities of Artificial Intelligence-Enabled Real-World Data Collection for Oncology Pharmacovigilance.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/39502657\" target=\"_blank\">Raising awareness of potential biases in medical machine learning: Experience from a Datathon.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/39513987\" target=\"_blank\">Septic Shock Requiring Three Vasopressors: Patient Demographics and Outcomes.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38844599\" target=\"_blank\">Social Determinants of Health and Limitation of Life-Sustaining Therapy in Neurocritical Care: A CHoRUS Pilot Project.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38127408\" target=\"_blank\">Testing the 'Faith Moves Mountains model' to increase Alzheimer's disease awareness, detection, and diagnosis among rural, racially, and ethnically diverse older adults.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/39014421\" target=\"_blank\">Utility and rationale for continuous EEG monitoring: a primer for the general intensivist.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/38829532\" target=\"_blank\">Why federated learning will do little to overcome the deeply embedded biases in clinical medicine.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/40312417\" target=\"_blank\">Building health systems capable of leveraging AI: applying Paul Farmer's 5S framework for equitable global health.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/40133756\" target=\"_blank\">Clinical Consequences of Disproportionate Free Valproate Elevation in Critically Ill Adult Patients: A Multicenter Retrospective Cohort Study.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/40126408\" target=\"_blank\">Differences in Arterial Blood Gas Testing by Race and Sex across 161 U.S. Hospitals in Four Electronic Health Record Databases.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/39763764\" target=\"_blank\">FAIRSCAPE: An Evolving AI-readiness Framework for Biomedical Research.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/40417515\" target=\"_blank\">Federated Multiple Imputation for Variables that Are Missing Not At Random in Distributed Electronic Health Records.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/40464151\" target=\"_blank\">Harvard Electroencephalography Database: A comprehensive clinical electroencephalographic resource from four Boston hospitals.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/39975902\" target=\"_blank\">Potential source of bias in AI models: Lactate measurement in the ICU as a template.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/39779929\" target=\"_blank\">The TRIPOD-LLM reporting guideline for studies using large language models.<\/a>","<a href=\"https://pubmed.ncbi.nlm.nih.gov/40539771\" target=\"_blank\">Toward a Universal Map of EEG: A Semantic, Low-Dimensional Manifold for EEG Classification, Clustering, and Prognostication.<\/a>"],[2024,2024,2024,2023,2023,2024,2023,2024,2022,2023,2023,2023,2023,2023,2024,2024,2024,2024,2024,2024,2024,2024,2024,2024,2024,2024,2024,2024,2024,2024,2024,2024,2024,2024,2024,2025,2025,2025,2025,2025,2025,2025,2025,2025],["Lancet Digit Health","PLOS Digit Health","Nat Med","Nat Rev Nephrol","Crit Care Med","J Crit Care","J Electrocardiol","BMJ Health Care Inform","Front Digit Health","J Intensive Care Med","BMC Med Inform Decis Mak","IEEE EMBS Int Conf Biomed Health Inform","J Electrocardiol","Crit Care Med","Sci Data","bioRxiv","BMJ Health Care Inform","medRxiv","NPJ Digit Med","Adv Neural Inf Process Syst","Res Sq","PLOS Digit Health","Crit Care Explor","J Imaging Inform Med","medRxiv","EBioMedicine","Epilepsia","JMIR Med Inform","JCO Clin Cancer Inform","medRxiv","Crit Care Explor","Neurocrit Care","Aging Ment Health","Crit Care","Intensive Care Med","BMC Glob Public Health","Neurocrit Care","Am J Respir Crit Care Med","bioRxiv","AMIA Annu Symp Proc","Epilepsia","Res Sq","Nat Med","Ann Neurol"],[44,19,15,20,11,7,6,5,9,6,2,2,0,0,1,4,1,3,4,1,1,2,0,2,0,3,1,0,2,3,0,0,0,1,1,0,0,2,0,1,0,0,21,0],[16.45,6.62,4.74,4.1,3.39,2.91,1.85,1.64,1.43,1.36,0.57,0.57,0,0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],["yes","no","no","no","yes","no","no","no","yes","yes","no","no","no","no","no","no","no","no","no","no","no","no","no","no","no","no","yes","no","no","no","no","no","no","no","no","no","no","no","no","no","no","no","no","no"]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Title<\/th>\n      <th>Year<\/th>\n      <th>Journal<\/th>\n      <th>Citations<\/th>\n      <th>RCR<\/th>\n      <th>Clinical citation<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":5,"scrollX":true,"order":[],"autoWidth":true,"columnDefs":[{"width":"320px","targets":0},{"className":"dt-right","targets":[1,3,4]},{"name":"Title","targets":0},{"name":"Year","targets":1},{"name":"Journal","targets":2},{"name":"Citations","targets":3},{"name":"RCR","targets":4},{"name":"Clinical citation","targets":5}],"orderClasses":false,"lengthMenu":[5,10,25,50,100]}},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+</section>
+<section id="code-repositories" class="level2">
+<h2 class="anchored" data-anchor-id="code-repositories">Code repositories</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div class="datatables html-widget html-fill-item" id="htmlwidget-fb2eb0dcb870518095ef" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-fb2eb0dcb870518095ef">{"x":{"filter":"none","vertical":false,"data":[["<a href=\"https://github.com/chorus-ai/Chorus_SOP\" target=\"_blank\">Chorus_SOP<\/a>","<a href=\"https://github.com/chorus-ai/chorus_waveform\" target=\"_blank\">chorus_waveform<\/a>","<a href=\"https://github.com/chorus-ai/chorus-container-apps\" target=\"_blank\">chorus-container-apps<\/a>","<a href=\"https://github.com/chorus-ai/data_acq_SOP\" target=\"_blank\">data_acq_SOP<\/a>","<a href=\"https://github.com/chorus-ai/.github\" target=\"_blank\">.github<\/a>","<a href=\"https://github.com/chorus-ai/DataAcquistionModule\" target=\"_blank\">DataAcquistionModule<\/a>","<a href=\"https://github.com/chorus-ai/chorus-extract-upload\" target=\"_blank\">chorus-extract-upload<\/a>","<a href=\"https://github.com/chorus-ai/privacy_scan_tool\" target=\"_blank\">privacy_scan_tool<\/a>","<a href=\"https://github.com/chorus-ai/2024-open-house\" target=\"_blank\">2024-open-house<\/a>","<a href=\"https://github.com/chorus-ai/chorus-apps-internal\" target=\"_blank\">chorus-apps-internal<\/a>","<a href=\"https://github.com/chorus-ai/deidentification_notes\" target=\"_blank\">deidentification_notes<\/a>","<a href=\"https://github.com/chorus-ai/IVe\" target=\"_blank\">IVe<\/a>","<a href=\"https://github.com/chorus-ai/CTP-deid\" target=\"_blank\">CTP-deid<\/a>","<a href=\"https://github.com/chorus-ai/CADA\" target=\"_blank\">CADA<\/a>","<a href=\"https://github.com/chorus-ai/CHoRUSReports\" target=\"_blank\">CHoRUSReports<\/a>","<a href=\"https://github.com/chorus-ai/chorus_imaging\" target=\"_blank\">chorus_imaging<\/a>","<a href=\"https://github.com/chorus-ai/StandardsModule\" target=\"_blank\">StandardsModule<\/a>","<a href=\"https://github.com/chorus-ai/chorus-mapping\" target=\"_blank\">chorus-mapping<\/a>","<a href=\"https://github.com/chorus-ai/cloud_public\" target=\"_blank\">cloud_public<\/a>","<a href=\"https://github.com/chorus-ai/chorus-cloud-pm\" target=\"_blank\">chorus-cloud-pm<\/a>","<a href=\"https://github.com/chorus-ai/chorus-developer\" target=\"_blank\">chorus-developer<\/a>","<a href=\"https://github.com/chorus-ai/chorus_waveform_resources\" target=\"_blank\">chorus_waveform_resources<\/a>","<a href=\"https://github.com/chorus-ai/demo-repository\" target=\"_blank\">demo-repository<\/a>","<a href=\"https://github.com/chorus-ai/MIMIC\" target=\"_blank\">MIMIC<\/a>","<a href=\"https://github.com/chorus-ai/OHNLP_tool\" target=\"_blank\">OHNLP_tool<\/a>","<a href=\"https://github.com/chorus-ai/Tooling-Team\" target=\"_blank\">Tooling-Team<\/a>","<a href=\"https://github.com/chorus-ai/NCC_SDOH\" target=\"_blank\">NCC_SDOH<\/a>"],["MDX","Jupyter Notebook","JavaScript","JavaScript",null,"JavaScript","Python","Python","Jupyter Notebook",null,null,"HTML",null,"HTML","R","Jupyter Notebook","JavaScript",null,null,null,"CSS",null,"HTML","Python",null,null,null],[19,10,7,4,4,4,3,3,3,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0],[76,0,106,0,0,0,40,0,0,1,0,21,11,9,7,0,0,0,0,0,0,0,0,0,0,0,0],[67,73,82,0,0,0,2,2,1,0,0,0,0,0,2,0,0,0,0,0,3,4,0,0,0,0,0],[3,3,5,2,0,0,1,4,1,0,0,0,0,2,0,2,2,1,1,0,0,0,0,0,0,0,0],["2026-08-26","2025-02-21","2026-07-21","2024-07-16","2024-05-09","2023-12-08","2026-07-20","2024-05-30","2024-04-19","2026-08-27","2024-06-03","2026-08-20","2025-12-22","2026-08-18","2026-04-01","2024-04-02","2024-05-07","2024-08-29","2025-06-16","2024-04-22","2024-05-20","2025-09-18","2023-02-01","2024-10-30","2023-03-02","2024-05-03","2024-05-22"]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Repository<\/th>\n      <th>Language<\/th>\n      <th>Contributors<\/th>\n      <th>Commits (12 months)<\/th>\n      <th>Merged PRs<\/th>\n      <th>Stars<\/th>\n      <th>Last push<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":5,"scrollX":true,"order":[],"columnDefs":[{"className":"dt-right","targets":[2,3,4,5]},{"name":"Repository","targets":0},{"name":"Language","targets":1},{"name":"Contributors","targets":2},{"name":"Commits (12 months)","targets":3},{"name":"Merged PRs","targets":4},{"name":"Stars","targets":5},{"name":"Last push","targets":6}],"autoWidth":false,"orderClasses":false,"lengthMenu":[5,10,25,50,100]}},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<p class="impact-source">
+Public repositories in the chorus-ai GitHub organization, forks excluded.
+</p>
+</section>
+<section id="members" class="level2">
+<h2 class="anchored" data-anchor-id="members">Members</h2>
+<div class="cell">
+<div class="cell-output-display">
+<div id="htmlwidget-23a7070cb2bb84d3b018" style="width:100%;height:232px;" class="plotly html-widget"></div>
+<script type="application/json" data-for="htmlwidget-23a7070cb2bb84d3b018">{"x":{"visdat":{"13abf2d5a46f2":["function () ","plotlyVisDat"]},"cur_data":"13abf2d5a46f2","attrs":{"13abf2d5a46f2":{"y":{},"x":{},"orientation":"h","marker":{"color":"#009E73"},"hovertemplate":"%{y}: %{x} members<extra><\/extra>","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"height":240,"margin":{"b":10,"l":10,"t":40,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"Members","gridcolor":"#EEEEEE","zeroline":false},"yaxis":{"domain":[0,1],"automargin":true,"title":"","gridcolor":"#EEEEEE","zeroline":false,"autorange":"reversed","type":"category","categoryorder":"array","categoryarray":["Trainee","Not a trainee","Not reported"]},"font":{"family":"Source Sans 3, Source Sans Pro, Helvetica, Arial, sans-serif","size":13},"legend":{"orientation":"h","x":0,"xanchor":"left","y":1.02,"yanchor":"bottom","traceorder":"normal"},"showlegend":false,"bargap":0.25,"hoverlabel":{"bgcolor":"white"},"hovermode":"closest"},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displaylogo":false,"modeBarButtonsToRemove":["lasso2d","select2d"]},"data":[{"y":["Not a trainee","Not reported","Trainee"],"x":[65,13,18],"orientation":"h","marker":{"color":"#009E73","line":{"color":"rgba(31,119,180,1)"}},"hovertemplate":["%{y}: %{x} members<extra><\/extra>","%{y}: %{x} members<extra><\/extra>","%{y}: %{x} members<extra><\/extra>"],"type":"bar","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<p class="impact-source">
+Everyone ever onboarded who belongs to this project, by trainee status (students, postdocs and early-career members are grouped as trainees). People who are only in the Sept 2026 roster have no trainee status (“Not reported”).
+</p>
+</section>
+<section id="team-science-surveys" class="level2">
+<h2 class="anchored" data-anchor-id="team-science-surveys">Team science surveys</h2>
+<p>Collaboration within the project, rated by survey respondents whose primary affiliation is CHoRUS (1 = very poor, 5 = excellent).</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="htmlwidget-af22de979c2253ea3301" style="width:100%;height:309px;" class="plotly html-widget"></div>
+<script type="application/json" data-for="htmlwidget-af22de979c2253ea3301">{"x":{"visdat":{"13abf327384a7":["function () ","plotlyVisDat"],"13abf3e0a09d1":["function () ","data"],"13abf50a9829":["function () ","data"]},"cur_data":"13abf50a9829","attrs":{"13abf3e0a09d1":{"colors":["#C6DBEF","#6BAED6","#08519C"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":{},"y":{},"xend":{},"yend":{},"type":"scatter","mode":"lines","line":{"color":"#DDDDDD","width":2},"showlegend":false,"hoverinfo":"none","inherit":true},"13abf50a9829":{"colors":["#C6DBEF","#6BAED6","#08519C"],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":{},"y":{},"type":"scatter","mode":"markers","color":{},"customdata":{},"marker":{"size":12,"line":{"color":"white","width":2}},"hovertemplate":"%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","inherit":true}},"layout":{"height":320,"margin":{"b":10,"l":10,"t":40,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"Mean rating (1-5)","gridcolor":"#EEEEEE","zeroline":false,"range":[1,5]},"yaxis":{"domain":[0,1],"automargin":true,"title":"","gridcolor":"#EEEEEE","zeroline":false,"type":"category","categoryorder":"array","categoryarray":["Overall productivity","Productivity of meetings","Resolving conflicts","Capitalizing on different strengths","Communication among collaborators"]},"font":{"family":"Source Sans 3, Source Sans Pro, Helvetica, Arial, sans-serif","size":13},"legend":{"orientation":"h","x":0,"xanchor":"left","y":1.02,"yanchor":"bottom","traceorder":"normal"},"showlegend":true,"bargap":0.25,"hoverlabel":{"bgcolor":"white"},"hovermode":"closest"},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displaylogo":false,"modeBarButtonsToRemove":["lasso2d","select2d"]},"data":[{"x":[3.3846153846153846,4,null,3.0769230769230771,3.75,null,3.4615384615384617,4.0555555555555554,null,3.1538461538461537,3.8999999999999999,null,3.3076923076923075,3.9047619047619047],"y":["Overall productivity","Overall productivity",null,"Productivity of meetings","Productivity of meetings",null,"Resolving conflicts","Resolving conflicts",null,"Capitalizing on different strengths","Capitalizing on different strengths",null,"Communication among collaborators","Communication among collaborators"],"type":"scatter","mode":"lines","line":{"color":"#DDDDDD","width":2},"showlegend":false,"hoverinfo":["none","none",null,"none","none",null,"none","none",null,"none","none",null,"none","none"],"marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[3.9047619047619047,3.8999999999999999,4.0499999999999998,3.75,4],"y":["Communication among collaborators","Capitalizing on different strengths","Resolving conflicts","Productivity of meetings","Overall productivity"],"type":"scatter","mode":"markers","customdata":[21,20,20,20,20],"marker":{"color":"rgba(198,219,239,1)","size":12,"line":{"color":"white","width":2}},"hovertemplate":["%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>"],"name":"Baseline","textfont":{"color":"rgba(198,219,239,1)"},"error_y":{"color":"rgba(198,219,239,1)"},"error_x":{"color":"rgba(198,219,239,1)"},"line":{"color":"rgba(198,219,239,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[3.6315789473684212,3.8947368421052633,4.0555555555555554,3.5789473684210527,3.736842105263158],"y":["Communication among collaborators","Capitalizing on different strengths","Resolving conflicts","Productivity of meetings","Overall productivity"],"type":"scatter","mode":"markers","customdata":[19,19,18,19,19],"marker":{"color":"rgba(107,174,214,1)","size":12,"line":{"color":"white","width":2}},"hovertemplate":["%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>"],"name":"6-month","textfont":{"color":"rgba(107,174,214,1)"},"error_y":{"color":"rgba(107,174,214,1)"},"error_x":{"color":"rgba(107,174,214,1)"},"line":{"color":"rgba(107,174,214,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[3.3076923076923075,3.1538461538461537,3.4615384615384617,3.0769230769230771,3.3846153846153846],"y":["Communication among collaborators","Capitalizing on different strengths","Resolving conflicts","Productivity of meetings","Overall productivity"],"type":"scatter","mode":"markers","customdata":[13,13,13,13,13],"marker":{"color":"rgba(8,81,156,1)","size":12,"line":{"color":"white","width":2}},"hovertemplate":["%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>","%{y}<br>%{fullData.name}: %{x:.2f} (n=%{customdata})<extra><\/extra>"],"name":"Nov 2025","textfont":{"color":"rgba(8,81,156,1)"},"error_y":{"color":"rgba(8,81,156,1)"},"error_x":{"color":"rgba(8,81,156,1)"},"line":{"color":"rgba(8,81,156,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<p class="impact-source">
+Respondents by wave: Baseline 24, 6-month 22, Nov 2025 17. Waves with fewer than 5 respondents are not shown.
+</p>
+<div class="cell">
+<div class="cell-output-display">
+
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div class="impact-source page-sources">
+<strong>Sources. </strong>
+Citation Report (December 2026) for paper and citation totals; bridge2aikg snapshot for papers by year; 
+NIH iCite; GitHub API; anonymized onboarding data; baseline, 6-month and November 2025 team science surveys; 
+public access counters read from each hosting service.
+ See 
+<a href="../about.html#data-sources">About the data</a>
+ for methods and dates.
+</div>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/bridge2ai\.github\.io\/b2ai-dashboard\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Bridge2AI Integration, Dissemination and Evaluation</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/bridge2ai/b2ai-dashboard/issues">
+<p>Questions or feedback</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

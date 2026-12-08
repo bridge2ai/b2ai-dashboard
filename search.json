@@ -1,0 +1,373 @@
+[
+  {
+    "objectID": "questions.html",
+    "href": "questions.html",
+    "title": "B2AI onboarding questions",
+    "section": "",
+    "text": "This document provides a comprehensive analysis of Bridge2AI (B2AI) consortium onboarding data, examining team composition, temporal evolution, institutional diversity, and participation patterns across data generation projects (DGPs) and cores. The analysis focuses on understanding the structure and dynamics of this large-scale team science initiative.\n\n\n\nTemporal scope: any aspects that may have temporally evolved.\nCareer stage classification: still trying to get the best columns for this – but want to gauge their career stage – Trainee/postdoc, early-career (assistant prof), mid-career (associate prof), senior (full prof)? Or based on years since terminal degree?\nSuccess metrics: are we evaluating “successful collaborations” – what are metrics/proxies to consider?\n\n\nNumber of cross-DGP collaborations?\nParticipation in multiple modules/cores? (most cores are deprecated)\nLongitudinal engagement (continued participation)?\nPublications/outputs (if available elsewhere)? (ask Jake/Sean)\n\n\nTeam composition variables of interest: beyond PIs and affiliations, maybe we can look at:\n\n\nExpertise diversity (based on the expertise field)?\nDisciplinary backgrounds (from degrees)?\nGeographic distribution?\nCore vs. DGP membership patterns?\n\n\nDGP identification: I see there are columns for Voice, AI-READi, CHoRUS, and CM4AI. Anything else to focus on?\n\n\n\n\n\nSuccess metrics: What specific outcomes define “successful collaboration” in B2AI? Are there milestone completion data, deliverable tracking, or quality metrics already being collected? (in addition to our milestone doc)\nCareer stage refinement: Do we have access to more detailed career information (academic ranks, years of experience) to improve career stage classification?\nLongitudinal tracking: Are there plans to track participants over time (tall ask?)? Understanding who stays engaged vs. who leaves would be valuable.\nPublication/output data: Maybe we can publication records, GitHub contributions, or dataset generation be linked to this onboarding data? (w/ Sean, Casey’s work?)\nNetwork data: Are there communication logs (email, Slack), meeting attendance, or other interaction data that could reveal actual collaboration patterns?\nSurvey integration: Maybe link team science evaluation surveys be linked to this onboarding data for richer analysis?\nSpecific hypotheses: For the commentary paper, what specific team composition questions are most relevant? E.g.:\n\nDoes institution type diversity predict better outcomes?\nDo cross-DGP participants serve as effective bridges?\nWhat career stage mix optimizes team performance?\nDoes geographic diversity enhance or complicate collaboration?\n\nPrivacy considerations: For publication, should all institution names be anonymized, or is it acceptable to identify top contributors?"
+  },
+  {
+    "objectID": "questions.html#overview",
+    "href": "questions.html#overview",
+    "title": "B2AI onboarding questions",
+    "section": "",
+    "text": "This document provides a comprehensive analysis of Bridge2AI (B2AI) consortium onboarding data, examining team composition, temporal evolution, institutional diversity, and participation patterns across data generation projects (DGPs) and cores. The analysis focuses on understanding the structure and dynamics of this large-scale team science initiative.\n\n\n\nTemporal scope: any aspects that may have temporally evolved.\nCareer stage classification: still trying to get the best columns for this – but want to gauge their career stage – Trainee/postdoc, early-career (assistant prof), mid-career (associate prof), senior (full prof)? Or based on years since terminal degree?\nSuccess metrics: are we evaluating “successful collaborations” – what are metrics/proxies to consider?\n\n\nNumber of cross-DGP collaborations?\nParticipation in multiple modules/cores? (most cores are deprecated)\nLongitudinal engagement (continued participation)?\nPublications/outputs (if available elsewhere)? (ask Jake/Sean)\n\n\nTeam composition variables of interest: beyond PIs and affiliations, maybe we can look at:\n\n\nExpertise diversity (based on the expertise field)?\nDisciplinary backgrounds (from degrees)?\nGeographic distribution?\nCore vs. DGP membership patterns?\n\n\nDGP identification: I see there are columns for Voice, AI-READi, CHoRUS, and CM4AI. Anything else to focus on?\n\n\n\n\n\nSuccess metrics: What specific outcomes define “successful collaboration” in B2AI? Are there milestone completion data, deliverable tracking, or quality metrics already being collected? (in addition to our milestone doc)\nCareer stage refinement: Do we have access to more detailed career information (academic ranks, years of experience) to improve career stage classification?\nLongitudinal tracking: Are there plans to track participants over time (tall ask?)? Understanding who stays engaged vs. who leaves would be valuable.\nPublication/output data: Maybe we can publication records, GitHub contributions, or dataset generation be linked to this onboarding data? (w/ Sean, Casey’s work?)\nNetwork data: Are there communication logs (email, Slack), meeting attendance, or other interaction data that could reveal actual collaboration patterns?\nSurvey integration: Maybe link team science evaluation surveys be linked to this onboarding data for richer analysis?\nSpecific hypotheses: For the commentary paper, what specific team composition questions are most relevant? E.g.:\n\nDoes institution type diversity predict better outcomes?\nDo cross-DGP participants serve as effective bridges?\nWhat career stage mix optimizes team performance?\nDoes geographic diversity enhance or complicate collaboration?\n\nPrivacy considerations: For publication, should all institution names be anonymized, or is it acceptable to identify top contributors?"
+  },
+  {
+    "objectID": "measures/dissemination.html",
+    "href": "measures/dissemination.html",
+    "title": "Dissemination",
+    "section": "",
+    "text": "How far does Bridge2AI’s work travel? This page follows the program’s publications and their citations: how often the work is cited relative to its field, which disciplines and countries cite it, and how members share it.\n438\nBridge2AI-funded papers\nNovember 6, 2026\n\n\n7,394\nCitations\nNovember 6, 2026\n\n\n1.83\nMedian Relative Citation Ratio\n1.0 is the field average\n\n\n82%\nCiting works from outside authors\nOctober 22, 2026\n\n\n136\nCountries citing the work\nOctober 22, 2026\nThe totals above come from the Bridge2AI Citation Report. The charts below use the earlier bridge2aikg snapshot of 413 award-verified papers (July 22, 2026), so their totals are lower."
+  },
+  {
+    "objectID": "measures/dissemination.html#publications",
+    "href": "measures/dissemination.html#publications",
+    "title": "Dissemination",
+    "section": "Publications",
+    "text": "Publications\n\n\n\n\n\n\n\nPapers whose OpenAlex funding record names one of the seven core Bridge2AI awards, from the July 22, 2026 snapshot. A paper funded by several awards appears under each, so the stacked total slightly exceeds 413. 2026 is a partial year."
+  },
+  {
+    "objectID": "measures/dissemination.html#recent-publications",
+    "href": "measures/dissemination.html#recent-publications",
+    "title": "Dissemination",
+    "section": "Recent publications",
+    "text": "Recent publications\n23 papers acknowledging Bridge2AI awards were published since October 1, 2026.\n\n\n\n\n\n\n\n\n\n\n\n\n\nJournal and conference papers published from October 1, 2026 whose OpenAlex funding record names a Bridge2AI award, pulled from OpenAlex on December 7, 2026. Funding records are sometimes added weeks after publication, so recent months can fill in later. In the chart, a paper funded by several awards counts under each."
+  },
+  {
+    "objectID": "measures/dissemination.html#citations",
+    "href": "measures/dissemination.html#citations",
+    "title": "Dissemination",
+    "section": "Citations",
+    "text": "Citations\n\n\n\n\n\n\n\n\n\n\n\n\nField-normalized citation impact (NIH iCite). NIH RePORTER links 205 papers to the seven Bridge2AI awards (records through 2025-06-28). 196 of them are also in the bridge2aikg corpus; the other 9 are listed below with “In bridge2aikg” = no. iCite’s Relative Citation Ratio (RCR) compares a paper’s citations with NIH-funded papers in the same field: 1.0 is average, 2.0 is twice the field rate. iCite assigns an RCR only once a paper is about two years old.\n\n\n\n\n1.83\nMedian Relative Citation Ratio\n66 papers old enough to score\n\n\n71%\nCited above the field average\nRCR at least 1.0\n\n\n12\nCited by a clinical article\n\n\n74\nLikely to be cited clinically\niCite translation score at least 0.5"
+  },
+  {
+    "objectID": "measures/dissemination.html#reach-beyond-the-core-fields",
+    "href": "measures/dissemination.html#reach-beyond-the-core-fields",
+    "title": "Dissemination",
+    "section": "Reach beyond the core fields",
+    "text": "Reach beyond the core fields\nThe OpenAlex primary field of each work that cites Bridge2AI, top 15.\n\n\n\n\n\n\n2.1% of citing works cite papers from more than one Bridge2AI project. The most common project pairs:"
+  },
+  {
+    "objectID": "measures/dissemination.html#geographic-reach",
+    "href": "measures/dissemination.html#geographic-reach",
+    "title": "Dissemination",
+    "section": "Geographic reach",
+    "text": "Geographic reach\nCountries of the institutions on works that cite Bridge2AI, by first year seen. Download geography for datasets and tools is still to come from the Google Form."
+  },
+  {
+    "objectID": "measures/dissemination.html#community-channels",
+    "href": "measures/dissemination.html#community-channels",
+    "title": "Dissemination",
+    "section": "Community channels",
+    "text": "Community channels\nConsortium members’ use of the shared communication channels, from the team science surveys. These cover internal members only, not outside users.\n\n\n\n\n\n\n\n\n\nSources. \nBridge2AI Citation Report (December 2026); bridge2aikg citation analysis (OpenAlex, snapshot of \nJuly 22, 2026\n); NIH iCite; team science surveys.\n See \nAbout the data\n for methods and dates."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Bridge2AI Impact",
+    "section": "",
+    "text": "How the NIH Bridge2AI program’s data, tools, standards and people are being used across biomedical AI: who adopts them, how far the work travels, and how the network is growing.\nPublications and citations as of November 6, 2026. Other measures are dated on their pages.\n438\nBridge2AI-funded papers\npublished works, November 6, 2026\n\n\n7,394\nCitations\nNovember 6, 2026\n\n\n82%\nCiting works from outside authors\nno shared author\n\n\n136\nCountries citing the work\nOctober 22, 2026\n\n\n511\nConsortium members\neveryone ever onboarded\n\n\n101\nCode contributors\nacross public repositories\nEach Data Generation Project has its own page with its datasets, papers, code and team survey results.\nVoice\nPrecision Public Health\n\n\n101\n papers\n\n\n706\n citations\n\n\n75\n members\n\n\n\n\nAI-READI\nSalutogenesis\n\n\n107\n papers\n\n\n1,225\n citations\n\n\n86\n members\n\n\n\n\nCHoRUS\nAI/ML for Clinical Care\n\n\n95\n papers\n\n\n1,858\n citations\n\n\n96\n members\n\n\n\n\nCM4AI\nFunctional Genomics\n\n\n51\n papers\n\n\n1,444\n citations\n\n\n67\n members\nThe consortium-wide measures, grouped by the three aims of the Bridge2AI evaluation.\n12\nclinical guidance documents citing Bridge2AI\n\nAdoption\nDataset access, code repositories, outside reuse of the data, and best practices taken up by others.\n\n\n\n136\ncountries citing Bridge2AI work\n\nDissemination\nPublications, citations and their field-normalized impact, and how far the work reaches by field and country.\n\n\n\n744\noutside co-author institutions\n\nNetwork\nWho belongs to the consortium, how the groups work together, outside collaborators and the next generation."
+  },
+  {
+    "objectID": "index.html#grand-challenges",
+    "href": "index.html#grand-challenges",
+    "title": "Bridge2AI Impact",
+    "section": "Grand Challenges",
+    "text": "Grand Challenges"
+  },
+  {
+    "objectID": "index.html#explore-the-measures",
+    "href": "index.html#explore-the-measures",
+    "title": "Bridge2AI Impact",
+    "section": "Explore the measures",
+    "text": "Explore the measures"
+  },
+  {
+    "objectID": "grand-challenges/cm4ai.html",
+    "href": "grand-challenges/cm4ai.html",
+    "title": "CM4AI",
+    "section": "",
+    "text": "Functional Genomics Grand Challenge. Data resources: Standards Explorer (datasets, data manifest, relevant standards and datasheet) · D4D datasheet\n51\nFunded papers\npublished works, November 6, 2026\n\n\n1,444\nCitations\nNovember 6, 2026\n\n\n1.73\nMedian Relative Citation Ratio\n12 papers old enough to score\n\n\n67\nMembers\neveryone ever onboarded\n\n\n4\nPublic code repositories\n2 contributors"
+  },
+  {
+    "objectID": "grand-challenges/cm4ai.html#data-access",
+    "href": "grand-challenges/cm4ai.html#data-access",
+    "title": "CM4AI",
+    "section": "Data access",
+    "text": "Data access\n\n\n\n\n\n\n\n\n\nCounters read from each hosting service on December 7, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
+  },
+  {
+    "objectID": "grand-challenges/cm4ai.html#publications-and-citations",
+    "href": "grand-challenges/cm4ai.html#publications-and-citations",
+    "title": "CM4AI",
+    "section": "Publications and citations",
+    "text": "Publications and citations\n\n\n\n\n\n\n\nPapers by publication year, from the July 22, 2026 bridge2aikg snapshot (59 papers). The paper and citation counts above are from the newer Citation Report.\n\nRecent publications\n\n\n\n\n\n\n\nJournal and conference papers published from October 1, 2026 whose OpenAlex funding record names a Bridge2AI award, pulled from OpenAlex on December 7, 2026. Funding records are sometimes added weeks after publication, so recent months can fill in later.\n\nPapers NIH RePORTER links to this project’s award, with field-normalized citation impact from NIH iCite (Relative Citation Ratio: 1.0 is the field average)."
+  },
+  {
+    "objectID": "grand-challenges/cm4ai.html#code-repositories",
+    "href": "grand-challenges/cm4ai.html#code-repositories",
+    "title": "CM4AI",
+    "section": "Code repositories",
+    "text": "Code repositories\n\n\n\n\n\n\n\nPublic repositories in the CM4AI GitHub organization, forks excluded."
+  },
+  {
+    "objectID": "grand-challenges/cm4ai.html#members",
+    "href": "grand-challenges/cm4ai.html#members",
+    "title": "CM4AI",
+    "section": "Members",
+    "text": "Members\n\n\n\n\n\n\n\nEveryone ever onboarded who belongs to this project, by trainee status (students, postdocs and early-career members are grouped as trainees). People who are only in the Sept 2026 roster have no trainee status (“Not reported”)."
+  },
+  {
+    "objectID": "grand-challenges/cm4ai.html#team-science-surveys",
+    "href": "grand-challenges/cm4ai.html#team-science-surveys",
+    "title": "CM4AI",
+    "section": "Team science surveys",
+    "text": "Team science surveys\nCollaboration within the project, rated by survey respondents whose primary affiliation is CM4AI (1 = very poor, 5 = excellent).\n\n\n\n\n\n\n\nRespondents by wave: Baseline 15, 6-month 8, Nov 2025 16. Waves with fewer than 5 respondents are not shown.\n\n\n\n\n\n\n\n\n\nSources. \nCitation Report (December 2026) for paper and citation totals; bridge2aikg snapshot for papers by year; \nNIH iCite; GitHub API; anonymized onboarding data; baseline, 6-month and November 2025 team science surveys; \npublic access counters read from each hosting service.\n See \nAbout the data\n for methods and dates."
+  },
+  {
+    "objectID": "grand-challenges/ai-readi.html",
+    "href": "grand-challenges/ai-readi.html",
+    "title": "AI-READI",
+    "section": "",
+    "text": "Salutogenesis Grand Challenge. Data resources: Standards Explorer (datasets, data manifest, relevant standards and datasheet) · D4D datasheet\n107\nFunded papers\npublished works, November 6, 2026\n\n\n1,225\nCitations\nNovember 6, 2026\n\n\n1.70\nMedian Relative Citation Ratio\n12 papers old enough to score\n\n\n86\nMembers\neveryone ever onboarded\n\n\n40\nPublic code repositories\n25 contributors"
+  },
+  {
+    "objectID": "grand-challenges/ai-readi.html#data-access",
+    "href": "grand-challenges/ai-readi.html#data-access",
+    "title": "AI-READI",
+    "section": "Data access",
+    "text": "Data access\n\n\n\n\n\n\n\n\n\nCounters read from each hosting service on December 7, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
+  },
+  {
+    "objectID": "grand-challenges/ai-readi.html#publications-and-citations",
+    "href": "grand-challenges/ai-readi.html#publications-and-citations",
+    "title": "AI-READI",
+    "section": "Publications and citations",
+    "text": "Publications and citations\n\n\n\n\n\n\n\nPapers by publication year, from the July 22, 2026 bridge2aikg snapshot (101 papers). The paper and citation counts above are from the newer Citation Report.\n\nRecent publications\n\n\n\n\n\n\n\nJournal and conference papers published from October 1, 2026 whose OpenAlex funding record names a Bridge2AI award, pulled from OpenAlex on December 7, 2026. Funding records are sometimes added weeks after publication, so recent months can fill in later.\n\nPapers NIH RePORTER links to this project’s award, with field-normalized citation impact from NIH iCite (Relative Citation Ratio: 1.0 is the field average)."
+  },
+  {
+    "objectID": "grand-challenges/ai-readi.html#code-repositories",
+    "href": "grand-challenges/ai-readi.html#code-repositories",
+    "title": "AI-READI",
+    "section": "Code repositories",
+    "text": "Code repositories\n\n\n\n\n\n\n\nPublic repositories in the AI-READI GitHub organization, forks excluded."
+  },
+  {
+    "objectID": "grand-challenges/ai-readi.html#members",
+    "href": "grand-challenges/ai-readi.html#members",
+    "title": "AI-READI",
+    "section": "Members",
+    "text": "Members\n\n\n\n\n\n\n\nEveryone ever onboarded who belongs to this project, by trainee status (students, postdocs and early-career members are grouped as trainees). People who are only in the Sept 2026 roster have no trainee status (“Not reported”)."
+  },
+  {
+    "objectID": "grand-challenges/ai-readi.html#team-science-surveys",
+    "href": "grand-challenges/ai-readi.html#team-science-surveys",
+    "title": "AI-READI",
+    "section": "Team science surveys",
+    "text": "Team science surveys\nCollaboration within the project, rated by survey respondents whose primary affiliation is AI-READI (1 = very poor, 5 = excellent).\n\n\n\n\n\n\n\nRespondents by wave: Baseline 17, 6-month 54, Nov 2025 0. Waves with fewer than 5 respondents are not shown.\n\n\n\n\n\n\n\n\n\nSources. \nCitation Report (December 2026) for paper and citation totals; bridge2aikg snapshot for papers by year; \nNIH iCite; GitHub API; anonymized onboarding data; baseline, 6-month and November 2025 team science surveys; \npublic access counters read from each hosting service.\n See \nAbout the data\n for methods and dates."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "This site tracks the impact of the NIH Common Fund’s Bridge2AI program. It is maintained by the Bridge2AI teaming and evaluation group. It shows only the measures that have data today; others are added as their data come in."
+  },
+  {
+    "objectID": "about.html#how-the-site-is-organized",
+    "href": "about.html#how-the-site-is-organized",
+    "title": "About",
+    "section": "How the site is organized",
+    "text": "How the site is organized\n\nOverview: headline numbers and links to everything else.\nGrand Challenges: one page for each Data Generation Project (Voice, AI-READI, CHoRUS, CM4AI).\nConsortium-wide measures, grouped by the three aims of the evaluation: Adoption of Bridge2AI practices and methods, Dissemination of products and knowledge, and Network growth and sustainability."
+  },
+  {
+    "objectID": "about.html#data-sources",
+    "href": "about.html#data-sources",
+    "title": "About",
+    "section": "Data sources",
+    "text": "Data sources\n\nPublications and citations. Headline numbers come from the Bridge2AI Citation Report (December 2026): publications as of November 6, 2026 and citing works as of October 22, 2026. The detailed publication, citation and collaboration charts come from the earlier bridge2aikg analysis of 413 award-verified publications (snapshot of July 22, 2026), so their totals are lower than the headline numbers.\nField-normalized citation impact. NIH iCite (records through 2025-06-28), with clinical-citation flags. Papers that mention Bridge2AI come from Europe PMC full-text search.\nDataset access. The public counters shown by each hosting service (Dataverse, Zenodo, PhysioNet, FAIRhub, GitHub releases), read on December 7, 2026, the same way as in the Bridge2AI Best-Practice Uptake report, which first collected them.\nCode. The GitHub API, for the public repositories of the consortium organizations.\nMembers and teamwork. The anonymized onboarding data and the baseline, 6-month and November 2025 team science surveys."
+  },
+  {
+    "objectID": "about.html#privacy",
+    "href": "about.html#privacy",
+    "title": "About",
+    "section": "Privacy",
+    "text": "Privacy\nMembership and survey results are shown only as counts. Groups with fewer than 5 people are combined or left out, so no one can be singled out."
+  },
+  {
+    "objectID": "about.html#team",
+    "href": "about.html#team",
+    "title": "About",
+    "section": "Team",
+    "text": "Team\n\nMoni Munoz-Torres\nSean Davis\nJanani Ravi\nGoldie Komaie, Christine Velez, Grace Gonzales (Evaluation)\nYulia Levites Strekalova (CHoRUS)\nJake Chen, Swathi Thaker, Pamela Foster (CM4AI)\nSara Singer, Colleen Cuddy (AI-READI)\nJamie Toghranegar (Voice)\nAnd others"
+  },
+  {
+    "objectID": "about.html#questions-or-feedback",
+    "href": "about.html#questions-or-feedback",
+    "title": "About",
+    "section": "Questions or feedback",
+    "text": "Questions or feedback\nEmail Janani Ravi or open an issue."
+  },
+  {
+    "objectID": "grand-challenges/chorus.html",
+    "href": "grand-challenges/chorus.html",
+    "title": "CHoRUS",
+    "section": "",
+    "text": "AI/ML for Clinical Care Grand Challenge. Data resources: Standards Explorer (datasets, data manifest, relevant standards and datasheet) · D4D datasheet\n95\nFunded papers\npublished works, November 6, 2026\n\n\n1,858\nCitations\nNovember 6, 2026\n\n\n1.75\nMedian Relative Citation Ratio\n14 papers old enough to score\n\n\n96\nMembers\neveryone ever onboarded\n\n\n27\nPublic code repositories\n32 contributors"
+  },
+  {
+    "objectID": "grand-challenges/chorus.html#data-access",
+    "href": "grand-challenges/chorus.html#data-access",
+    "title": "CHoRUS",
+    "section": "Data access",
+    "text": "Data access\n\n\nCHoRUS data are analyzed inside a controlled cloud environment and cannot be downloaded, so there is no public download counter.\n\n\n\nCounters read from each hosting service on December 7, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
+  },
+  {
+    "objectID": "grand-challenges/chorus.html#publications-and-citations",
+    "href": "grand-challenges/chorus.html#publications-and-citations",
+    "title": "CHoRUS",
+    "section": "Publications and citations",
+    "text": "Publications and citations\n\n\n\n\n\n\n\nPapers by publication year, from the July 22, 2026 bridge2aikg snapshot (86 papers). The paper and citation counts above are from the newer Citation Report.\n\nRecent publications\n\n\n\n\n\n\n\nJournal and conference papers published from October 1, 2026 whose OpenAlex funding record names a Bridge2AI award, pulled from OpenAlex on December 7, 2026. Funding records are sometimes added weeks after publication, so recent months can fill in later.\n\nPapers NIH RePORTER links to this project’s award, with field-normalized citation impact from NIH iCite (Relative Citation Ratio: 1.0 is the field average)."
+  },
+  {
+    "objectID": "grand-challenges/chorus.html#code-repositories",
+    "href": "grand-challenges/chorus.html#code-repositories",
+    "title": "CHoRUS",
+    "section": "Code repositories",
+    "text": "Code repositories\n\n\n\n\n\n\n\nPublic repositories in the chorus-ai GitHub organization, forks excluded."
+  },
+  {
+    "objectID": "grand-challenges/chorus.html#members",
+    "href": "grand-challenges/chorus.html#members",
+    "title": "CHoRUS",
+    "section": "Members",
+    "text": "Members\n\n\n\n\n\n\n\nEveryone ever onboarded who belongs to this project, by trainee status (students, postdocs and early-career members are grouped as trainees). People who are only in the Sept 2026 roster have no trainee status (“Not reported”)."
+  },
+  {
+    "objectID": "grand-challenges/chorus.html#team-science-surveys",
+    "href": "grand-challenges/chorus.html#team-science-surveys",
+    "title": "CHoRUS",
+    "section": "Team science surveys",
+    "text": "Team science surveys\nCollaboration within the project, rated by survey respondents whose primary affiliation is CHoRUS (1 = very poor, 5 = excellent).\n\n\n\n\n\n\n\nRespondents by wave: Baseline 24, 6-month 22, Nov 2025 17. Waves with fewer than 5 respondents are not shown.\n\n\n\n\n\n\n\n\n\nSources. \nCitation Report (December 2026) for paper and citation totals; bridge2aikg snapshot for papers by year; \nNIH iCite; GitHub API; anonymized onboarding data; baseline, 6-month and November 2025 team science surveys; \npublic access counters read from each hosting service.\n See \nAbout the data\n for methods and dates."
+  },
+  {
+    "objectID": "grand-challenges/voice.html",
+    "href": "grand-challenges/voice.html",
+    "title": "Voice",
+    "section": "",
+    "text": "Precision Public Health Grand Challenge. Data resources: Standards Explorer (datasets, data manifest, relevant standards and datasheet) · D4D datasheet\n101\nFunded papers\npublished works, November 6, 2026\n\n\n706\nCitations\nNovember 6, 2026\n\n\n1.68\nMedian Relative Citation Ratio\n12 papers old enough to score\n\n\n75\nMembers\neveryone ever onboarded\n\n\n7\nPublic code repositories\n14 contributors"
+  },
+  {
+    "objectID": "grand-challenges/voice.html#data-access",
+    "href": "grand-challenges/voice.html#data-access",
+    "title": "Voice",
+    "section": "Data access",
+    "text": "Data access\n\n\n\n\n\n\n\nCounters read from each hosting service on December 7, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
+  },
+  {
+    "objectID": "grand-challenges/voice.html#publications-and-citations",
+    "href": "grand-challenges/voice.html#publications-and-citations",
+    "title": "Voice",
+    "section": "Publications and citations",
+    "text": "Publications and citations\n\n\n\n\n\n\n\nPapers by publication year, from the July 22, 2026 bridge2aikg snapshot (80 papers). The paper and citation counts above are from the newer Citation Report.\n\nRecent publications\n\n\n\n\n\n\n\nJournal and conference papers published from October 1, 2026 whose OpenAlex funding record names a Bridge2AI award, pulled from OpenAlex on December 7, 2026. Funding records are sometimes added weeks after publication, so recent months can fill in later.\n\nPapers NIH RePORTER links to this project’s award, with field-normalized citation impact from NIH iCite (Relative Citation Ratio: 1.0 is the field average)."
+  },
+  {
+    "objectID": "grand-challenges/voice.html#code-repositories",
+    "href": "grand-challenges/voice.html#code-repositories",
+    "title": "Voice",
+    "section": "Code repositories",
+    "text": "Code repositories\n\n\n\n\n\n\n\nVoice code lives in the shared sensein lab organization, so only its Bridge2AI repositories, chosen by name, are counted."
+  },
+  {
+    "objectID": "grand-challenges/voice.html#members",
+    "href": "grand-challenges/voice.html#members",
+    "title": "Voice",
+    "section": "Members",
+    "text": "Members\n\n\n\n\n\n\n\nEveryone ever onboarded who belongs to this project, by trainee status (students, postdocs and early-career members are grouped as trainees). People who are only in the Sept 2026 roster have no trainee status (“Not reported”)."
+  },
+  {
+    "objectID": "grand-challenges/voice.html#team-science-surveys",
+    "href": "grand-challenges/voice.html#team-science-surveys",
+    "title": "Voice",
+    "section": "Team science surveys",
+    "text": "Team science surveys\nCollaboration within the project, rated by survey respondents whose primary affiliation is Voice (1 = very poor, 5 = excellent).\n\n\n\n\n\n\n\nRespondents by wave: Baseline 29, 6-month 18, Nov 2025 19. Waves with fewer than 5 respondents are not shown.\n\n\n\n\n\n\n\n\n\nSources. \nCitation Report (December 2026) for paper and citation totals; bridge2aikg snapshot for papers by year; \nNIH iCite; GitHub API; anonymized onboarding data; baseline, 6-month and November 2025 team science surveys; \npublic access counters read from each hosting service.\n See \nAbout the data\n for methods and dates."
+  },
+  {
+    "objectID": "measures/adoption.html",
+    "href": "measures/adoption.html",
+    "title": "Adoption",
+    "section": "",
+    "text": "Are researchers outside the program using what Bridge2AI built? This page tracks access to the datasets and code, studies that reuse the data, and best practices and guidance that draw on the program’s work.\n4,963\nCM4AI download events\nfive Dataverse releases\n\n\n1,255\nAI-READI approved access requests\nfour FAIRhub releases\n\n\n92\nPublic code repositories\n101 contributors\n\n\n12\nClinical guidance documents citing Bridge2AI\n10 with no shared author"
+  },
+  {
+    "objectID": "measures/adoption.html#data-and-resource-usage",
+    "href": "measures/adoption.html#data-and-resource-usage",
+    "title": "Adoption",
+    "section": "Data and resource usage",
+    "text": "Data and resource usage\nResearchers are requesting and downloading multiple releases of the Bridge2AI datasets. 4,963 download events across five dated CM4AI releases on Dataverse, and 1,255 approved access requests across four AI-READI releases on FAIRhub.\n\n\n\n\nCM4AI: Dataverse download events\n\n\n\n\nAI-READI: FAIRhub approved access requests\n\n\n\n\n\n\nAccess to supporting resources, not just the scientific data, is recorded too: the Voice data-collection instruments have been downloaded more than the datasets themselves. CHoRUS data are analyzed inside a controlled cloud environment and cannot be downloaded.\n\n\n\n\n\n\n\nCounters read from each hosting service on December 7, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
+  },
+  {
+    "objectID": "measures/adoption.html#code-repositories",
+    "href": "measures/adoption.html#code-repositories",
+    "title": "Adoption",
+    "section": "Code repositories",
+    "text": "Code repositories\nPublic repositories in the four consortium GitHub organizations, plus the Bridge2AI Voice repositories in the shared sensein lab organization, pulled from the GitHub API on 2026-10-01 20:26 UTC. Forks are excluded from the totals. Clone and page-view traffic needs maintainer access to each repository, so GCs report it through the Google Form.\n\n\n\n\n92\nPublic repositories\nexcluding forks\n\n\n20\nWith commits in the last 90 days\n\n\n101\nDistinct contributors\nGitHub accounts, bots excluded\n\n\n2,242\nMerged pull requests\nall time\n\n\n3,294\nClosed issues\n1,384 still open\n\n\n207\nStars\n85 forks\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nActivity is concentrated: bridge2ai/data-sheets-schema accounts for 71% of all commits in the last 90 days, nearly all from a single contributor, so commit and issue totals say more about a few active repositories than about the consortium as a whole. Contributor and active-repository counts are the steadier signals.\nAll repositories, sorted by contributors (search or sort any column):"
+  },
+  {
+    "objectID": "measures/adoption.html#dataset-reuse",
+    "href": "measures/adoption.html#dataset-reuse",
+    "title": "Adoption",
+    "section": "Dataset reuse",
+    "text": "Dataset reuse\nEvery citing work of the flagship dataset papers, read and classified by hand in the bridge2aikg analysis. Clear hands-on reuse is real but still the minority outcome.\n\n\n\n\n\n\nPapers that mention Bridge2AI. Europe PMC full-text search finds papers that name Bridge2AI whether or not they cite a Bridge2AI paper or list a Bridge2AI award. Papers by consortium members are mostly the project’s own work; papers by outside authors are evidence of uptake.\n\n\n\n\n\n\n66 papers mention Bridge2AI without citing a Bridge2AI paper or naming an award: 28 by outside authors (soft citations) and 38 with at least one consortium member, which are likely consortium publications missing from the award-matched count.\n\n\n\n\n\n\n\nFrom the Europe PMC export in the bridge2ai_eval_data spreadsheet. Consortium is an approximate tag: the paper’s author list contains a Bridge2AI consortium author name or an onboarded member’s surname and first initial, so a common surname can be tagged consortium by mistake."
+  },
+  {
+    "objectID": "measures/adoption.html#best-practices-and-guidance",
+    "href": "measures/adoption.html#best-practices-and-guidance",
+    "title": "Adoption",
+    "section": "Best practices and guidance",
+    "text": "Best practices and guidance\n12 clinical guidance documents cite Bridge2AI work, 10 of them with no shared author. 12 reporting standards also cite it.\n\n\n\n\n\n\nThe funders named on the works that cite Bridge2AI are a proxy for Bridge2AI’s use in new grants. A direct NIH RePORTER or Overton search has not been run yet.\n\n\n\n\n\n\n\n\n\nSources. \npublic access counters read from Dataverse, Zenodo, PhysioNet, FAIRhub and GitHub (December 7, 2026); \nGitHub API; bridge2aikg citation analysis; Europe PMC and NIH iCite via the bridge2ai_eval_data spreadsheet.\n See \nAbout the data\n for methods and dates."
+  },
+  {
+    "objectID": "measures/network.html",
+    "href": "measures/network.html",
+    "title": "Network",
+    "section": "",
+    "text": "Is Bridge2AI building a lasting network? This page covers who belongs to the consortium, how the groups work together and rate that collaboration, the outside institutions they publish with, and the early-career researchers taking up the work.\n511\nConsortium members\nonboarding form and Sept 2026 roster\n\n\n100\nTrainees and early-career members\n\n\n25\nMembers in more than one DGP\n\n\n744\nOutside co-author institutions\nOctober 22, 2026"
+  },
+  {
+    "objectID": "measures/network.html#consortium-membership",
+    "href": "measures/network.html#consortium-membership",
+    "title": "Network",
+    "section": "Consortium membership",
+    "text": "Consortium membership\nFrom the anonymized onboarding data, which combines the Nov 2025 onboarding form with the Sept 2026 roster, one row per person. Trainee status comes from the onboarding form, so people who are only in the roster show as “Not reported”. Only counts are shown.\n\n\n\n\n\n\nGrowth over time. Cumulative members by onboarding month. Only people who completed the onboarding form have a date, so people who are only in the Sept 2026 roster are not counted here.\n\n\n\n\n\n\nInstitutions and cores. Members by type of home institution, and by core or working-group module. Groups with fewer than 5 members are combined into “Other” or left out, so no one can be singled out.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nExpertise. The most common areas of expertise members listed when onboarding."
+  },
+  {
+    "objectID": "measures/network.html#cross-group-interaction",
+    "href": "measures/network.html#cross-group-interaction",
+    "title": "Network",
+    "section": "Cross-group interaction",
+    "text": "Cross-group interaction\nHow much each 6-month survey respondent interacts with each DGP and core (responses coded 1 = not at all to 6 = full collaboration).\n\n\n\n\n\n\nCollaboration challenges. How much of a challenge each area of teamwork was for 6-month survey respondents (1 = not at all, 5 = a great extent)."
+  },
+  {
+    "objectID": "measures/network.html#collaboration-quality-over-time",
+    "href": "measures/network.html#collaboration-quality-over-time",
+    "title": "Network",
+    "section": "Collaboration quality over time",
+    "text": "Collaboration quality over time\nMean rating of collaboration within each respondent’s own group (1 = very poor, 5 = excellent), asked the same way in the baseline, 6-month and November 2025 surveys. Each Grand Challenge page shows the same ratings for that project’s respondents."
+  },
+  {
+    "objectID": "measures/network.html#external-collaborators",
+    "href": "measures/network.html#external-collaborators",
+    "title": "Network",
+    "section": "External collaborators",
+    "text": "External collaborators\nIn the July 22, 2026 snapshot, 262 of the 413 papers have a consortium institution and an outside institution on the same author list, reaching 674 outside institutions. Healthcare institutions are a proxy for clinical collaborations."
+  },
+  {
+    "objectID": "measures/network.html#next-generation",
+    "href": "measures/network.html#next-generation",
+    "title": "Network",
+    "section": "Next generation",
+    "text": "Next generation\nCareer stage of everyone who has cited Bridge2AI work, by total career publication count (a rough proxy: a low count can also be a senior clinician’s first paper). 48% of citing works include at least one author with three or fewer papers.\n\n\n\n\n\n\n\n\n\nSources. \nanonymized onboarding data; baseline, 6-month and November 2025 team science surveys; \nbridge2aikg citation analysis (OpenAlex, snapshot of \nJuly 22, 2026\n; methods and caveats in the \nbridge2aikg impact report\n).\n See \nAbout the data\n for methods and dates."
+  }
+]
