@@ -95,7 +95,7 @@
     "href": "grand-challenges/cm4ai.html#data-access",
     "title": "CM4AI",
     "section": "Data access",
-    "text": "Data access\n\n\n\n\n\n\n\n\n\nCounters read from each hosting service on December 7, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
+    "text": "Data access\n\n\n\n\n\n\n\n\n\nCounters read from each hosting service on December 8, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
   },
   {
     "objectID": "grand-challenges/cm4ai.html#publications-and-citations",
@@ -137,7 +137,7 @@
     "href": "grand-challenges/ai-readi.html#data-access",
     "title": "AI-READI",
     "section": "Data access",
-    "text": "Data access\n\n\n\n\n\n\n\n\n\nCounters read from each hosting service on December 7, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
+    "text": "Data access\n\n\n\n\n\n\n\n\n\nCounters read from each hosting service on December 8, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
   },
   {
     "objectID": "grand-challenges/ai-readi.html#publications-and-citations",
@@ -186,7 +186,7 @@
     "href": "about.html#data-sources",
     "title": "About",
     "section": "Data sources",
-    "text": "Data sources\n\nPublications and citations. Headline numbers come from the Bridge2AI Citation Report (December 2026): publications as of November 6, 2026 and citing works as of October 22, 2026. The detailed publication, citation and collaboration charts come from the earlier bridge2aikg analysis of 413 award-verified publications (snapshot of July 22, 2026), so their totals are lower than the headline numbers.\nField-normalized citation impact. NIH iCite (records through 2025-06-28), with clinical-citation flags. Papers that mention Bridge2AI come from Europe PMC full-text search.\nDataset access. The public counters shown by each hosting service (Dataverse, Zenodo, PhysioNet, FAIRhub, GitHub releases), read on December 7, 2026, the same way as in the Bridge2AI Best-Practice Uptake report, which first collected them.\nCode. The GitHub API, for the public repositories of the consortium organizations.\nMembers and teamwork. The anonymized onboarding data and the baseline, 6-month and November 2025 team science surveys."
+    "text": "Data sources\n\nPublications and citations. Headline numbers come from the Bridge2AI Citation Report (December 2026): publications as of November 6, 2026 and citing works as of October 22, 2026. The detailed publication, citation and collaboration charts come from the earlier bridge2aikg analysis of 413 award-verified publications (snapshot of July 22, 2026), so their totals are lower than the headline numbers.\nField-normalized citation impact. NIH iCite (records through 2025-06-28), with clinical-citation flags. Papers that mention Bridge2AI come from Europe PMC full-text search.\nDataset access. The public counters shown by each hosting service (Dataverse, Zenodo, PhysioNet, FAIRhub, GitHub releases), read on December 8, 2026, the same way as in the Bridge2AI Best-Practice Uptake report, which first collected them.\nCode. The GitHub API, for the public repositories of the consortium organizations.\nMembers and teamwork. The anonymized onboarding data and the baseline, 6-month and November 2025 team science surveys."
   },
   {
     "objectID": "about.html#privacy",
@@ -221,7 +221,7 @@
     "href": "grand-challenges/chorus.html#data-access",
     "title": "CHoRUS",
     "section": "Data access",
-    "text": "Data access\n\n\nCHoRUS data are analyzed inside a controlled cloud environment and cannot be downloaded, so there is no public download counter.\n\n\n\nCounters read from each hosting service on December 7, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
+    "text": "Data access\n\n\nCHoRUS data are analyzed inside a controlled cloud environment and cannot be downloaded, so there is no public download counter.\n\n\n\nCounters read from each hosting service on December 8, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
   },
   {
     "objectID": "grand-challenges/chorus.html#publications-and-citations",
@@ -263,7 +263,7 @@
     "href": "grand-challenges/voice.html#data-access",
     "title": "Voice",
     "section": "Data access",
-    "text": "Data access\n\n\n\n\n\n\n\nCounters read from each hosting service on December 7, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
+    "text": "Data access\n\n\n\n\n\n\n\nCounters read from each hosting service on December 8, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
   },
   {
     "objectID": "grand-challenges/voice.html#publications-and-citations",
@@ -298,14 +298,14 @@
     "href": "measures/adoption.html",
     "title": "Adoption",
     "section": "",
-    "text": "Are researchers outside the program using what Bridge2AI built? This page tracks access to the datasets and code, studies that reuse the data, and best practices and guidance that draw on the program’s work.\n4,963\nCM4AI download events\nfive Dataverse releases\n\n\n1,255\nAI-READI approved access requests\nfour FAIRhub releases\n\n\n92\nPublic code repositories\n101 contributors\n\n\n12\nClinical guidance documents citing Bridge2AI\n10 with no shared author"
+    "text": "Are researchers outside the program using what Bridge2AI built? This page tracks access to the datasets and code, studies that reuse the data, and best practices and guidance that draw on the program’s work.\n4,971\nCM4AI download events\nfive Dataverse releases\n\n\n1,257\nAI-READI approved access requests\nfour FAIRhub releases\n\n\n92\nPublic code repositories\n101 contributors\n\n\n12\nClinical guidance documents citing Bridge2AI\n10 with no shared author"
   },
   {
     "objectID": "measures/adoption.html#data-and-resource-usage",
     "href": "measures/adoption.html#data-and-resource-usage",
     "title": "Adoption",
     "section": "Data and resource usage",
-    "text": "Data and resource usage\nResearchers are requesting and downloading multiple releases of the Bridge2AI datasets. 4,963 download events across five dated CM4AI releases on Dataverse, and 1,255 approved access requests across four AI-READI releases on FAIRhub.\n\n\n\n\nCM4AI: Dataverse download events\n\n\n\n\nAI-READI: FAIRhub approved access requests\n\n\n\n\n\n\nAccess to supporting resources, not just the scientific data, is recorded too: the Voice data-collection instruments have been downloaded more than the datasets themselves. CHoRUS data are analyzed inside a controlled cloud environment and cannot be downloaded.\n\n\n\n\n\n\n\nCounters read from each hosting service on December 7, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
+    "text": "Data and resource usage\nResearchers are requesting and downloading multiple releases of the Bridge2AI datasets. 4,971 download events across five dated CM4AI releases on Dataverse, and 1,257 approved access requests across four AI-READI releases on FAIRhub.\n\n\n\n\nCM4AI: Dataverse download events\n\n\n\n\nAI-READI: FAIRhub approved access requests\n\n\n\n\n\n\nAccess to supporting resources, not just the scientific data, is recorded too: the Voice data-collection instruments have been downloaded more than the datasets themselves. CHoRUS data are analyzed inside a controlled cloud environment and cannot be downloaded.\n\n\n\n\n\n\n\nCounters read from each hosting service on December 8, 2026, following the method of the Bridge2AI Best-Practice Uptake report. Each counter keeps its provider’s unit: approved requests record permission to obtain data, downloads record retrieval and registered viewers count accounts that viewed a release, so they are not added together. A person can appear more than once."
   },
   {
     "objectID": "measures/adoption.html#code-repositories",
@@ -326,7 +326,7 @@
     "href": "measures/adoption.html#best-practices-and-guidance",
     "title": "Adoption",
     "section": "Best practices and guidance",
-    "text": "Best practices and guidance\n12 clinical guidance documents cite Bridge2AI work, 10 of them with no shared author. 12 reporting standards also cite it.\n\n\n\n\n\n\nThe funders named on the works that cite Bridge2AI are a proxy for Bridge2AI’s use in new grants. A direct NIH RePORTER or Overton search has not been run yet.\n\n\n\n\n\n\n\n\n\nSources. \npublic access counters read from Dataverse, Zenodo, PhysioNet, FAIRhub and GitHub (December 7, 2026); \nGitHub API; bridge2aikg citation analysis; Europe PMC and NIH iCite via the bridge2ai_eval_data spreadsheet.\n See \nAbout the data\n for methods and dates."
+    "text": "Best practices and guidance\n12 clinical guidance documents cite Bridge2AI work, 10 of them with no shared author. 12 reporting standards also cite it.\n\n\n\n\n\n\nThe funders named on the works that cite Bridge2AI are a proxy for Bridge2AI’s use in new grants. A direct NIH RePORTER or Overton search has not been run yet.\n\n\n\n\n\n\n\n\n\nSources. \npublic access counters read from Dataverse, Zenodo, PhysioNet, FAIRhub and GitHub (December 8, 2026); \nGitHub API; bridge2aikg citation analysis; Europe PMC and NIH iCite via the bridge2ai_eval_data spreadsheet.\n See \nAbout the data\n for methods and dates."
   },
   {
     "objectID": "measures/network.html",
