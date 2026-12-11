@@ -25,28 +25,28 @@
     "href": "measures/dissemination.html#publications",
     "title": "Dissemination",
     "section": "Publications",
-    "text": "Publications\n\n\n\n\n\n\n\nPapers whose OpenAlex funding record names one of the seven core Bridge2AI awards, from the July 22, 2026 snapshot. A paper funded by several awards appears under each, so the stacked total slightly exceeds 413. 2026 is a partial year."
+    "text": "Publications\n\n\n\n\n\n\n\nThe July 22, 2026 snapshot contains 413 distinct papers. The four data-generation projects each have a category. BRIDGE Center combines the three coordinating awards. Each paper counts once per group it acknowledges, so the bars can add up to more than the number of distinct papers. 2026 is a partial year."
   },
   {
     "objectID": "measures/dissemination.html#recent-publications",
     "href": "measures/dissemination.html#recent-publications",
     "title": "Dissemination",
     "section": "Recent publications",
-    "text": "Recent publications\n23 papers acknowledging Bridge2AI awards were published since October 1, 2026.\n\n\n\n\n\n\n\n\n\n\n\n\n\nJournal and conference papers published from October 1, 2026 whose OpenAlex funding record names a Bridge2AI award, pulled from OpenAlex on December 7, 2026. Funding records are sometimes added weeks after publication, so recent months can fill in later. In the chart, a paper funded by several awards counts under each."
+    "text": "Recent publications\n23 papers acknowledging Bridge2AI awards were published since October 1, 2026.\n\n\n\n\n\n\n\n\n\n\n\n\n\nJournal and conference papers published from October 1, 2026 whose OpenAlex funding record names a Bridge2AI award, pulled from OpenAlex on December 7, 2026. Funding records are sometimes added weeks after publication, so recent months can fill in later. Each paper counts once per reporting group, including papers that name multiple BRIDGE Center awards."
   },
   {
     "objectID": "measures/dissemination.html#citations",
     "href": "measures/dissemination.html#citations",
     "title": "Dissemination",
     "section": "Citations",
-    "text": "Citations\n\n\n\n\n\n\n\n\n\n\n\n\nField-normalized citation impact (NIH iCite). NIH RePORTER links 205 papers to the seven Bridge2AI awards (records through 2025-06-28). 196 of them are also in the bridge2aikg corpus; the other 9 are listed below with “In bridge2aikg” = no. iCite’s Relative Citation Ratio (RCR) compares a paper’s citations with NIH-funded papers in the same field: 1.0 is average, 2.0 is twice the field rate. iCite assigns an RCR only once a paper is about two years old.\n\n\n\n\n1.83\nMedian Relative Citation Ratio\n66 papers old enough to score\n\n\n71%\nCited above the field average\nRCR at least 1.0\n\n\n12\nCited by a clinical article\n\n\n74\nLikely to be cited clinically\niCite translation score at least 0.5"
+    "text": "Citations\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe July citation summary assigns each cited paper to one funding group. The publications chart above credits a paper to every group it acknowledges. Both charts combine the three coordinating awards under BRIDGE Center.\n\nField-normalized citation impact (NIH iCite). NIH RePORTER links 205 papers to the seven Bridge2AI awards (records through 2025-06-28). 196 of them are also in the bridge2aikg corpus; the other 9 are listed below with “In bridge2aikg” = no. iCite’s Relative Citation Ratio (RCR) compares a paper’s citations with NIH-funded papers in the same field: 1.0 is average, 2.0 is twice the field rate. iCite assigns an RCR only once a paper is about two years old.\n\n\n\n\n1.83\nMedian Relative Citation Ratio\n66 papers old enough to score\n\n\n71%\nCited above the field average\nRCR at least 1.0\n\n\n12\nCited by a clinical article\n\n\n74\nLikely to be cited clinically\niCite translation score at least 0.5"
   },
   {
     "objectID": "measures/dissemination.html#reach-beyond-the-core-fields",
     "href": "measures/dissemination.html#reach-beyond-the-core-fields",
     "title": "Dissemination",
     "section": "Reach beyond the core fields",
-    "text": "Reach beyond the core fields\nThe OpenAlex primary field of each work that cites Bridge2AI, top 15.\n\n\n\n\n\n\n2.1% of citing works cite papers from more than one Bridge2AI project. The most common project pairs:"
+    "text": "Reach beyond the core fields\nThe OpenAlex primary field of each work that cites Bridge2AI, top 15.\n\n\n\n\n\n\n2.1% of citing works cite papers from more than one Bridge2AI project. The most common combinations are shown below."
   },
   {
     "objectID": "measures/dissemination.html#geographic-reach",
